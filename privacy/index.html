@@ -61,10 +61,11 @@
     <h2 id="ai-pictures">4. AI pictures</h2>
     <p>AI pictures are optional and available in app version 1.2.0 and later. When you ask for one:</p>
     <ul>
-      <li>The text you type is sent to our server (hosted by Cloudflare) and from there to our picture service (hosted by Modal), only to make the picture. Our server does not store your text, but it may stay in the technical logs of the picture service for a limited time. Please do not type personal information.</li>
+      <li>The text you type is sent to our server (hosted by Cloudflare) and from there to our picture service (hosted by Modal), only to make the picture. Our server does not store your text unless you report a picture (see below), but it may stay in the technical logs of the picture service for a limited time. Please do not type personal information.</li>
       <li>The finished picture is kept on our server for a short time, about 10 to 20 minutes after your last request for it, so that it can be delivered again if the connection breaks. Then it is deleted; database backups may keep it for up to 30 days. Your drawings and photos are not sent.</li>
       <li>To prevent abuse and count free pictures, the app also sends an anonymous account identifier, a device identifier, a random identifier that confirms a watched video and, with Pro, a purchase identifier. The device identifier and your IP address are used to count requests only as coded values that change every day; the originals are not stored.</li>
       <li>The counters are deleted after 30 days. A technical history (anonymous account identifier, time, result and cost of a request, without your text or picture) is kept as long as we need it to control costs and prevent abuse.</li>
+      <li>If you report a picture, we receive the reason, the kind of picture (a drawing or a background) and the text it was made from, together with your anonymous account identifier. The picture itself is not sent. We use reports to look into the problem and to improve protection against such pictures. We delete them after 90 days; database backups may keep them for up to 30 more days.</li>
     </ul>
 
     <h2 id="third-parties">5. Third-party services</h2>
