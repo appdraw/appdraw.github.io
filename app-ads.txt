@@ -1,3 +1,5 @@
+#AdMob
+google.com, pub-5675402463765868, DIRECT, f08c47fec0942fa0
 #Updated 31.03.2026
 #Appodeal
 appodeal.com, 441208, DIRECT
