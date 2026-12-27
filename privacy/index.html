@@ -35,7 +35,7 @@
     <h2 id="summary">1. Summary</h2>
     <ul>
       <li>You do not need an account. We never ask for your name, email or phone number.</li>
-      <li>Your drawings, animations and photos stay on your device. We cannot see them. If you use AI pictures, the text you type is sent to our server to make the picture (section 4).</li>
+      <li>Your drawings, animations and photos stay on your device. We cannot see them. If you use AI pictures, the text you type is sent to our server to check it and make the picture (section 4).</li>
       <li>The app is free and shows ads, and offers an optional paid version, AppDraw Pro. Our analytics and advertising partners collect some device and usage data automatically, as described below.</li>
     </ul>
 
@@ -61,7 +61,8 @@
     <h2 id="ai-pictures">4. AI pictures</h2>
     <p>AI pictures are optional and available in app version 1.2.0 and later. When you ask for one:</p>
     <ul>
-      <li>The text you type is sent to our server (hosted by Cloudflare) and from there to our picture service (hosted by Modal), only to make the picture. Our server does not store your text unless you report a picture (see below), but it may stay in the technical logs of the picture service for a limited time. Please do not type personal information.</li>
+      <li>The text you type is sent to our server (hosted by Cloudflare) and from there to our picture service (hosted by Modal), only to check it and make the picture. Our server does not store your text unless you report a picture (see below), but it may stay in the technical logs of the picture service for a limited time. Please do not type personal information.</li>
+      <li>Before a picture is made, an automatic filter reads the text. It is an AI model that runs at Cloudflare, and it looks for things that we do not draw, such as nudity, cruelty or hate. If it finds them, no picture is made. The filter gets only the text, does not keep it and does not use it to train AI models.</li>
       <li>The finished picture is kept on our server for a short time, about 10 to 20 minutes after your last request for it, so that it can be delivered again if the connection breaks. Then it is deleted; database backups may keep it for up to 30 days. Your drawings and photos are not sent.</li>
       <li>To prevent abuse and count free pictures, the app also sends an anonymous account identifier, a device identifier, a random identifier that confirms a watched video and, with Pro, a purchase identifier. The device identifier and your IP address are used to count requests only as coded values that change every day; the originals are not stored.</li>
       <li>The counters are deleted after 30 days. A technical history (anonymous account identifier, time, result and cost of a request, without your text or picture) is kept as long as we need it to control costs and prevent abuse.</li>
@@ -76,7 +77,7 @@
       <li>Meta (Facebook SDK, app events and ad campaign measurement): <a href="https://www.facebook.com/privacy/policy">facebook.com/privacy/policy</a></li>
       <li>Google AdMob (ads, app version 1.2.0 and later): <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a></li>
       <li>RevenueCat (AppDraw Pro purchases): <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></li>
-      <li>Cloudflare (hosting of our server for AI pictures): <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></li>
+      <li>Cloudflare (hosting of our server for AI pictures, automatic check of the text): <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></li>
       <li>Modal (making AI pictures): <a href="https://modal.com/legal/privacy-policy">modal.com/legal/privacy-policy</a></li>
       <li>Appodeal (ad mediation, only app versions 1.1.0 to 1.1.7): <a href="https://appodeal.com/privacy-policy">appodeal.com/privacy-policy</a></li>
     </ul>
